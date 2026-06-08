@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi 👋, I'm Quy (Angelo Bui)
+# Hi 👋, I'm Angelo Bui
 ### Freelance Software & Embedded Developer · Vietnam 🇻🇳
 
 [![Profile Views](https://komarev.com/ghpvc/?username=quytttb&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/quytttb)
@@ -11,7 +11,7 @@
 
 ## 👋 Giới thiệu
 
-Xin chào! Mình là **Quy** — lập trình viên phần mềm tại **Việt Nam**, hiện đang làm **freelancer** và tập trung vào các dự án **IoT công nghiệp**, **ứng dụng desktop (Qt/Python)**, **router / OpenWrt**, và **web/mobile** khi khách hàng cần.
+Xin chào! Mình là **Angelo Bui** — lập trình viên phần mềm tại **Việt Nam**, hiện đang làm **freelancer** và tập trung vào các dự án **IoT công nghiệp**, **ứng dụng desktop (Qt/Python)**, **router / OpenWrt**, và **web/mobile** khi khách hàng cần.
 
 Mình thích biến yêu cầu thực tế thành phần mềm chạy được trên thiết bị thật: từ Raspberry Pi đọc cảm biến Modbus, đến app quản lý tập trung trên Windows/Linux, đến unlock/flash firmware router nhà mạng.
 
@@ -23,7 +23,7 @@ Mình thích biến yêu cầu thực tế thành phần mềm chạy được t
 
 ## 👨‍💻 About me (EN)
 
-Hi! I'm **Quy** — a software developer based in **Vietnam**, currently working as a **freelancer** with a focus on **industrial IoT**, **desktop apps (Qt/Python)**, **router/OpenWrt hacking**, and **web/mobile** when clients need it.
+Hi! I'm **Angelo Bui** — a software developer based in **Vietnam**, currently working as a **freelancer** with a focus on **industrial IoT**, **desktop apps (Qt/Python)**, **router/OpenWrt hacking**, and **web/mobile** when clients need it.
 
 I enjoy shipping software that runs on real hardware — from Raspberry Pi sensor loggers over Modbus, to centralized monitoring apps, to carrier-router unlock and custom firmware workflows.
 
