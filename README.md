@@ -2,7 +2,7 @@
 
 # Angelo Bui
 
-**Freelance Software & Embedded Developer — Vietnam** :flag_vn:
+**Freelance Software & Embedded Developer — Vietnam** 🇻🇳:
 
 Firmware · Industrial IoT · Qt/PySide6 desktop · OpenWrt · Modbus/SCADA
 
