@@ -12,7 +12,7 @@ Firmware · Industrial IoT · Qt/PySide6 desktop · OpenWrt · Modbus/SCADA
 
 </div>
 
-## <img src="https://api.iconify.design/material-symbols/person-outline.svg?color=0e75b6" height="22" align="top" /> Giới thiệu
+## 👋 Giới thiệu
 
 Mình là **Angelo Bui**, lập trình viên phần mềm tại **Việt Nam**, hiện làm **freelancer** tập trung vào **IoT công nghiệp**, **ứng dụng desktop (Qt/Python)**, **router / OpenWrt**, và **web/mobile** theo nhu cầu khách hàng.
 
@@ -39,7 +39,7 @@ I enjoy shipping software that runs on real hardware — from Raspberry Pi senso
 
 </details>
 
-## <img src="https://api.iconify.design/material-symbols/build-outline.svg?color=0e75b6" height="22" align="top" /> Tech Stack
+## 🛠️ Tech Stack
 
 **Languages**
 
@@ -81,7 +81,7 @@ I enjoy shipping software that runs on real hardware — from Raspberry Pi senso
   <img title="VS Code" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" height="34" />
 </p>
 
-## <img src="https://api.iconify.design/material-symbols/precision-manufacturing-outline.svg?color=0e75b6" height="22" align="top" /> Đang xây dựng gần đây
+## 🏭 Đang xây dựng gần đây
 
 **IoT công nghiệp — Hệ Data Logger** · thiết bị edge trên Pi → Modbus TCP → app trung tâm giám sát
 
@@ -109,7 +109,7 @@ Cảm biến ──(Modbus RTU)──▶ Data Logger (Pi) ──(Modbus TCP)─�
 | [**HOC_IoT**](https://github.com/quytttb/HOC_IoT) | Nhật ký & roadmap chuyển hướng sang **Kỹ sư Embedded IoT** | C/C++ · Embedded |
 | [**FomularLatex**](https://github.com/quytttb/FomularLatex) | Bộ tạo **câu hỏi toán học** bằng Python và LaTeX | Python · LaTeX |
 
-## <img src="https://api.iconify.design/material-symbols/star-outline.svg?color=0e75b6" height="22" align="top" /> Dự án nổi bật
+## 📌 Dự án nổi bật
 
 <p>
   <a href="https://github.com/quytttb/data-logger">
@@ -130,7 +130,7 @@ Cảm biến ──(Modbus RTU)──▶ Data Logger (Pi) ──(Modbus TCP)─�
 
 Các dự án khác: [central-logger](https://github.com/quytttb/central-logger) · [immortalwrt-mt798x-rebase](https://github.com/quytttb/immortalwrt-mt798x-rebase) · [FomularLatex](https://github.com/quytttb/FomularLatex) · [etrainer-mobile](https://github.com/quytttb/etrainer-mobile) · [movie-booking-app](https://github.com/quytttb/movie-booking-app) · [Restaurantly](https://github.com/quytttb/Restaurantly)
 
-## <img src="https://api.iconify.design/material-symbols/work-outline.svg?color=0e75b6" height="22" align="top" /> Nhận dự án freelance
+## 💼 Nhận dự án freelance
 
 - **IoT / SCADA** — đọc cảm biến Modbus RTU/TCP, edge device (Raspberry Pi), đồng bộ dữ liệu, dashboard
 - **Desktop app** — Qt 6 (C++ / PySide6), QML, triển khai Linux/Windows
@@ -139,7 +139,7 @@ Các dự án khác: [central-logger](https://github.com/quytttb/central-logger)
 
 Liên hệ: [quyquaquyet02tx@gmail.com](mailto:quyquaquyet02tx@gmail.com) — *open to freelance & collaboration on IoT, embedded, and full-stack projects.*
 
-## <img src="https://api.iconify.design/material-symbols/bar-chart.svg?color=0e75b6" height="22" align="top" /> GitHub Stats
+## 📊 GitHub Stats
 
 <p>
   <img src="https://github-readme-stats.vercel.app/api?username=quytttb&show_icons=true&locale=en&hide_border=true" alt="GitHub Stats" height="160" />
